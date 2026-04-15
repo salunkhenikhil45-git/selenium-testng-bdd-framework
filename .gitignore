@@ -1,0 +1,25 @@
+# Maven build output
+target/
+
+# Test output (reports, screenshots, logs)
+# Keep the folder structure but ignore generated files
+test-output/screenshots/
+test-output/logs/
+test-output/*.html
+test-output/*.json
+test-output/rerun.txt
+
+# IDE files
+.idea/
+*.iml
+.eclipse/
+.settings/
+.classpath
+.project
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# WebDriverManager cached drivers
+.wdm/

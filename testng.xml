@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+
+<!--
+    testng.xml - TestNG suite configuration
+    Run all tests  : mvn test
+    Run smoke only : mvn test -Dcucumber.filter.tags="@Smoke"
+-->
+<suite name="Selenium-TestNG-BDD-Suite" verbose="1" parallel="methods" thread-count="2">
+
+    <test name="Regression Suite">
+        <classes>
+            <class name="runners.TestRunner"/>
+        </classes>
+    </test>
+
+</suite>
